@@ -492,3 +492,5 @@ For questions or issues:
 
 Made with ❤️ for MBA BITS Financial Management Assignment
 
+#   E q u i t y _ R e s e a r c h _ A I  
+ 
